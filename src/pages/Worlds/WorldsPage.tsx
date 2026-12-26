@@ -7,7 +7,7 @@ import { attempt } from "@/services/actions";
 import { native } from "@/services/native";
 import { ask, openMenu, type MenuItem } from "@/stores/app";
 import type { Server, World } from "@/types";
-import { bytes, dateTime, isIdle } from "@/utils/format";
+import { isLive, bytes, dateTime, isIdle } from "@/utils/format";
 
 export default function WorldsPage({ s }: { s: Server }) {
   const qc = useQueryClient();
@@ -101,7 +101,7 @@ export default function WorldsPage({ s }: { s: Server }) {
                 {w.active && <Tag color="var(--success)">In use</Tag>}
               </div>
               <div className="text-[13.5px] text-fg2">
-                {w.pending ? "Generated the next time the server starts" : `${bytes(w.size)}${w.modified ? ` · saved ${dateTime(w.modified)}` : ""}`}
+                {w.pending ? (isLive(s.status) ? "New, and not saved to disk yet" : "Generated the next time the server starts") : `${bytes(w.size)}${w.modified ? ` · saved ${dateTime(w.modified)}` : ""}`}
                 {w.companions.length > 0 && " · includes the Nether and End"}
               </div>
             </div>
