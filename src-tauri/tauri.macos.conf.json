@@ -1,0 +1,21 @@
+{
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "EmberHost",
+        "width": 1440,
+        "height": 920,
+        "minWidth": 1000,
+        "minHeight": 680,
+        "center": true,
+        "decorations": true,
+        "titleBarStyle": "Overlay",
+        "hiddenTitle": true,
+        "trafficLightPosition": { "x": 34, "y": 38 },
+        "backgroundColor": "#090A0E"
+      }
+    ]
+  },
+  "bundle": { "targets": ["app", "dmg"] }
+}

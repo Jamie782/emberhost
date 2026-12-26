@@ -1,0 +1,86 @@
+/* Every colour, radius and duration in the app comes from here. */
+:root {
+  --accent: #bc414c;
+  --accent-hover: color-mix(in oklab, var(--accent) 88%, white);
+  --accent-pressed: color-mix(in oklab, var(--accent) 88%, black);
+
+  --bg: #090a0e;
+  --panel: rgb(13 14 19 / 0.94);
+  --sidebar: rgb(17 17 23 / 0.86);
+  --card: #15161b;
+  --elevated: #1b1c23;
+  --input: #202126;
+  --button: #23242a;
+  --hover: #2b2c33;
+  --selected: #39373d;
+  --nav: rgb(255 255 255 / 0.028);
+  --nav-hover: rgb(255 255 255 / 0.06);
+
+  --text: #f5f5f7;
+  --text-2: #adadb5;
+  --text-3: #85858f;
+  --on-accent: #fff;
+
+  --border: #303138;
+  --border-soft: rgb(255 255 255 / 0.09);
+
+  --success: #6bcc91;
+  --warning: #e9b968;
+  --orange: #e2945c;
+  --error: #f28b8b;
+  --info: #87a9e8;
+  --stopped: #85858d;
+  --glow: rgb(150 26 38 / 0.62);
+  --alert: rgb(120 38 46 / 0.24);
+  --alert-border: rgb(200 104 110 / 0.5);
+
+  --r-panel: 28px;
+  --r-card: 28px;
+  --r-inner: 6px;
+  --r-input: 12px;
+  --r-dialog: 24px;
+
+  --fast: 140ms;
+  --mid: 180ms;
+  --glide: 0.3s cubic-bezier(0.3, 1.1, 0.4, 1);
+  --slow: 230ms;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  --font: -apple-system, "SF Pro Text", "Inter Variable", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono Variable", "Cascadia Mono", Consolas, monospace;
+}
+
+:root[data-theme="light"] {
+  --bg: #e9e7e9;
+  --panel: rgb(250 249 250 / 0.95);
+  --sidebar: rgb(243 241 243 / 0.88);
+  --card: #ffffff;
+  --elevated: #ffffff;
+  --input: #f0eef0;
+  --button: #f0eef0;
+  --hover: #e5e2e5;
+  --selected: #dcd8dc;
+  --nav: rgb(0 0 0 / 0.028);
+  --nav-hover: rgb(0 0 0 / 0.055);
+  --text: #1b1a1e;
+  --text-2: #57555d;
+  --text-3: #6f6d76;
+  --border: #d5d2d6;
+  --border-soft: rgb(0 0 0 / 0.1);
+  --success: #1f8a4c;
+  --warning: #96650a;
+  --orange: #a9531a;
+  --error: #b3323c;
+  --info: #3563b8;
+  --stopped: #8d8b93;
+  --glow: rgb(190 70 80 / 0.22);
+  --alert: rgb(200 80 90 / 0.1);
+  --alert-border: rgb(180 60 70 / 0.35);
+}
+
+:root[data-motion="reduced"] {
+  --fast: 0ms;
+  --mid: 0ms;
+  --glide: 0ms;
+  --slow: 0ms;
+}
